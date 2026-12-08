@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khu vực cá nhân Exness · Bản mô phỏng</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="header.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Đến nội dung</a>
+  <div class="app">
+    <header class="topbar">
+      <button id="menu" class="shell-button" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Menu" data-icon="menu"></button>
+      <a class="brand" href="#accounts"><img src="exness-logo.svg" width="122" height="40" alt="Exness"></a>
+      <div class="session">
+        <button type="button" class="balance" aria-label="Số dư" data-header-panel="wallet">
+          <span data-icon="wallet"></span><span class="balance-text"><strong>1,250.00</strong> USD</span>
+        </button>
+        <button type="button" class="shell-button" aria-label="Giao diện" data-icon="sun" data-header-panel="theme"></button>
+        <button type="button" class="shell-button" aria-label="Ngôn ngữ" data-icon="globe" data-header-panel="language"></button>
+        <button type="button" class="shell-button" aria-label="Trợ giúp" data-icon="help" data-header-panel="help"></button>
+        <button type="button" class="shell-button" aria-label="Thông báo" data-icon="bell" data-header-panel="notifications"></button>
+        <button type="button" class="shell-button" aria-label="Ứng dụng" data-icon="grid" data-header-panel="apps"></button>
+        <button type="button" class="shell-button" aria-label="Hồ sơ" data-icon="profile" data-header-panel="profile"></button>
+      </div>
+      <div id="header-panel" role="region" tabindex="-1" inert></div>
+    </header>
+    <aside id="sidebar">
+      <nav aria-label="Điều hướng chính"></nav>
+      <div class="sidebar-footer">
+        <button type="button" class="referral" data-preview="Giới thiệu nhà giao dịch, nhận hoa hồng">
+          <span data-icon="people"></span><span class="nav-label">Giới thiệu nhà giao dịch, nhận hoa hồng</span>
+        </button>
+        <button id="collapse" class="shell-button" type="button" aria-controls="sidebar" aria-expanded="true" aria-label="Thu gọn menu" data-icon="collapse"></button>
+      </div>
+    </aside>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <dialog id="preview" aria-labelledby="preview-title">
+    <h2 id="preview-title"></h2>
+    <p>Mục này chỉ hiển thị trong bản mô phỏng.</p>
+    <form method="dialog"><button class="quiet">Đóng</button></form>
+  </dialog>
+</body>
+</html>
